@@ -15,6 +15,6 @@
 ## rsync folders
 
 ```
-# Para simular añadir opcioon "/L"
-robocopy "C:\Music\FLAC" "E:\FLAC" /MIR /Z /R:2 /W:5 /FFT
+# Para simular añadir opcion "/L"
+robocopy "C:\CDs" E:\ /MIR /R:2 /W:5 /FFT /XD "System Volume Information" "$RECYCLE.BIN"
 ```
