@@ -11,3 +11,10 @@
 ```
 %windir%\System32\shutdown.exe /h
 ```
+
+## rsync folders
+
+```
+# Para simular añadir opcioon "/L"
+robocopy "C:\Music\FLAC" "E:\FLAC" /MIR /Z /R:2 /W:5 /FFT
+```
